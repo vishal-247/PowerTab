@@ -1,3 +1,38 @@
+# PowerTab
+
+PowerTab is a Chrome New Tab extension turning the browser's new-tab page into a local-first infinite spatial workspace.
+
+## Project Structure
+
+```text
+PowerTab/
+├── frontend/          # Standalone Vite + React + TypeScript app
+│   ├── src/
+│   ├── public/
+│   ├── index.html
+│   ├── package.json
+│   ├── pnpm-lock.yaml
+│   ├── vite.config.ts
+│   ├── tsconfig*.json
+│   └── eslint.config.js
+├── backend/           # Placeholder for future backend services
+└── project_overview.md
+```
+
+## Getting Started
+
+Run frontend commands from the `frontend/` directory:
+
+```bash
+cd frontend
+pnpm install
+pnpm dev      # Start dev server
+pnpm build    # Type-check and build
+pnpm lint     # Run ESLint
+```
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
